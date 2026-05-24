@@ -1,0 +1,53 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+ font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100%;
+  width: 100%;
+}
+.container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #71a1e9, #151516);
+}
+h1{
+  font-size: 2.5em;
+  margin-bottom: 2.5rem;
+  color: #ccc;
+}
+p{
+  text-align: center;
+  font-size: 1.5em;
+  margin-bottom: 20px;
+  color: #ccc;
+}
+.btn{
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-left: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+.btn:hover{
+  opacity: 0.9;
+}
+.btn:active{
+  opacity: 0.6;
+}
+.increment{
+  background-color: #28a745;
+}
+.decrement{
+  background-color: #dc3545;
+}
