@@ -37,17 +37,30 @@ p{
   border-radius: 5px;
   cursor: pointer;
   font-size: 16px;
-  transition: background-color 0.3s;
+  transition: 0.5s;
 }
 .btn:hover{
-  opacity: 0.9;
+  animation: 0.5s animate forwards;
+ 
 }
 .btn:active{
-  opacity: 0.6;
+  animation: 0.1s animate2 forwards ; 
+ 
 }
 .increment{
   background-color: #28a745;
 }
 .decrement{
   background-color: #dc3545;
+}
+@keyframes animate {
+  100% {
+    transform: scale(1.1);
+  }
+}
+@keyframes animate2 {
+  
+  100% {
+    transform: scale(0.9);
+  }
 }

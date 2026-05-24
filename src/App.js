@@ -9,7 +9,7 @@ const App = () => {
     if (count <= 0) {
       setCount(0);
     }
-  }
+  };
   const reset = () => setCount(0);
   return (
     <div className="container">
@@ -17,9 +17,19 @@ const App = () => {
       <div>
         <p>Current Count: {count}</p>
 
-        <button onClick={increment} className="btn increment">Increment</button>
-        <button onClick={decrement} className="btn decrement">Decrement</button>
-        <button onClick={reset} className="btn">Reset</button>
+        <button onClick={increment} className="btn increment ">
+          Increment
+        </button>
+        {(count !== 0) && (
+        <button onClick={decrement} className="btn decrement none">
+          Decrement
+        </button>
+          )}
+        {(count !== 0) && (
+          <button onClick={reset} className="btn">
+            Reset
+          </button>
+        )}
       </div>
     </div>
   );
